@@ -1,0 +1,27 @@
+[
+  {
+    "id": "lin",
+    "role": "researcher",
+    "team": "river"
+  },
+  {
+    "id": "fang",
+    "role": "curator",
+    "team": "library"
+  },
+  {
+    "id": "sun",
+    "role": "reviewer",
+    "team": "methods"
+  },
+  {
+    "id": "chen",
+    "role": "reader",
+    "team": "college"
+  },
+  {
+    "id": "lu",
+    "role": "reader",
+    "team": "college"
+  }
+]
